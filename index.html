@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Giga360 Academia — Treine com estrutura de verdade</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topo">
+    <div class="logo">GIGA<span>360</span></div>
+    <nav id="menu">
+      <a href="#beneficios">Benefícios</a>
+      <a href="#planos">Planos</a>
+      <a href="#depoimentos">Depoimentos</a>
+      <a href="#contato" class="botao">Quero treinar</a>
+    </nav>
+    <button id="btn-menu" type="button" aria-label="Abrir menu">☰</button>
+  </header>
+
+  <section class="hero">
+    <h1>Treine com estrutura de verdade</h1>
+    <p>Musculação, funcional e aulas coletivas, com acompanhamento e horário flexível.</p>
+    <a class="botao grande" href="#contato">Agendar aula experimental grátis</a>
+    <p class="prova">+500 alunos ativos · Avaliação 4,9/5</p>
+  </section>
+
+  <section id="beneficios" class="secao">
+    <h2>Por que treinar aqui</h2>
+    <div class="cards">
+      <div class="card"><h3>🏋️ Equipamentos novos</h3><p>Aparelhos modernos e manutenção em dia.</p></div>
+      <div class="card"><h3>🧑‍🏫 Acompanhamento</h3><p>Treino montado por profissional, com revisão mensal.</p></div>
+      <div class="card"><h3>🕐 Horário flexível</h3><p>Aberto das 6h às 23h, inclusive aos sábados.</p></div>
+    </div>
+  </section>
+
+  <section id="planos" class="secao">
+    <h2>Planos</h2>
+    <div class="cards">
+      <div class="card plano">
+        <h3>Essencial</h3>
+        <p class="preco">R$ 99<span>/mês</span></p>
+        <ul><li>Musculação</li><li>Horário livre</li><li>Avaliação física</li></ul>
+        <a class="botao" href="#contato">Escolher Essencial</a>
+      </div>
+      <div class="card plano destaque">
+        <h3>Plus</h3>
+        <p class="preco">R$ 149<span>/mês</span></p>
+        <ul><li>Tudo do Essencial</li><li>Aulas coletivas</li><li>App de treino</li></ul>
+        <a class="botao" href="#contato">Escolher Plus</a>
+      </div>
+      <div class="card plano">
+        <h3>Premium</h3>
+        <p class="preco">R$ 219<span>/mês</span></p>
+        <ul><li>Tudo do Plus</li><li>Personal 2x por semana</li><li>Nutricionista</li></ul>
+        <a class="botao" href="#contato">Escolher Premium</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="depoimentos" class="secao">
+    <h2>Quem treina, recomenda</h2>
+    <div class="cards">
+      <blockquote class="card">“Perdi 8 kg em 6 meses com o acompanhamento daqui.”<cite>— Ana, aluna há 1 ano</cite></blockquote>
+      <blockquote class="card">“Consigo treinar antes do trabalho, sem fila nos aparelhos.”<cite>— Carlos, aluno há 8 meses</cite></blockquote>
+    </div>
+  </section>
+
+  <section id="contato" class="secao">
+    <h2>Agende sua aula experimental grátis</h2>
+    <form id="form-contato">
+      <input id="nome" placeholder="Seu nome" required>
+      <input id="telefone" type="tel" placeholder="WhatsApp" required>
+      <select id="plano">
+        <option value="Essencial">Plano Essencial</option>
+        <option value="Plus">Plano Plus</option>
+        <option value="Premium">Plano Premium</option>
+      </select>
+      <button type="submit">Quero agendar</button>
+    </form>
+    <p id="mensagem-sucesso" class="sucesso" hidden>Recebido! Vamos te chamar no WhatsApp para agendar. 💪</p>
+  </section>
+
+  <footer>
+    <p>Giga360 Academia — projeto de portfólio. Endereço e contato fictícios.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
